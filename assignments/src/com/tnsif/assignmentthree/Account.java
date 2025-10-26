@@ -1,4 +1,4 @@
-package cpm.tnsif.assignmentthree;
+package com.tnsif.assignmentthree;
 public class Account extends Bank {
     protected String accountHolderName;
     protected double balance;

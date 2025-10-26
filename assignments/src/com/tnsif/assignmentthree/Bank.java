@@ -1,4 +1,4 @@
-package cpm.tnsif.assignmentthree;
+package com.tnsif.assignmentthree;
 public class Bank {
 	private static int totalAccounts = 0;
 

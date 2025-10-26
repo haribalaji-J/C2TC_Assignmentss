@@ -1,4 +1,4 @@
-package cpm.tnsif.assignmentthree;
+package com.tnsif.assignmentthree;
 
 public class Main {
     public static void main(String[] args) {

@@ -1,4 +1,4 @@
-package cpm.tnsif.assignmentthree;
+package com.tnsif.assignmentthree;
 public class Transaction {
 	private final double transactionFee = 10.0;
 

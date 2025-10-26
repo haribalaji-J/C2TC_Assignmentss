@@ -1,4 +1,4 @@
-package cpm.tnsif.assignmentthree;
+package com.tnsif.assignmentthree;
 
 public class CheckingAccount extends Account {
     private double overdraftLimit = 1000.0;

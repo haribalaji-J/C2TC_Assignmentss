@@ -1,4 +1,4 @@
-package cpm.tnsif.assignmentthree;
+package com.tnsif.assignmentthree;
 public class Savingsaccount extends Account {
     private double interestRate = 0.03; // 3% interest rate
 
